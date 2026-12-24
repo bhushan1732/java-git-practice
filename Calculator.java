@@ -11,11 +11,17 @@ public class Calculator {
     {
     	return a*b;
     }
+    
+    public int divide(int a, int b)
+    {
+    	return a/b;
+    }
 
     public static void main(String[] args) {
         Calculator calc = new Calculator();
         System.out.println("Add: " + calc.add(5, 3));
         System.out.println("Subtract: " + calc.subtract(5, 3));
         System.out.println("multiply: " + calc.multiply(5, 3));
+        System.out.println("divide: " + calc.divide(5, 3));
     }
 }
